@@ -9,5 +9,5 @@ This is a public Red Team engagement against *Game of Active Directory* (GitHub:
 The report included is for public release.
 
 ## Engagement Demo Video
-[![Video Tutorial](https://img.youtube.com/iHW-li8rrK0/maxresdefault.jpg)](https://youtu.be/iHW-li8rrK0)
+[![Video Tutorial](https://i.ytimg.com/vi/iHW-li8rrK0/maxresdefault.jpg)](https://youtu.be/iHW-li8rrK0)
 
